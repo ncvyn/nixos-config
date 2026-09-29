@@ -20,19 +20,23 @@
       ])
     ];
 
-    nixos = {
-      boot.kernelModules = [ "ntsync" ];
+    nixos =
+      { config, ... }:
+      {
+        boot.kernelModules = [ "ntsync" ];
 
-      hardware = {
-        keyboard.qmk.enable = true;
-        nvidia = {
-          modesetting.enable = true;
-          open = true;
+        hardware = {
+          keyboard.qmk.enable = true;
+          nvidia = {
+            modesetting.enable = true;
+            open = true;
+            # v595 regressed text rendering in Steam's CEF web views under Wayland
+            package = config.boot.kernelPackages.nvidiaPackages.new_feature;
+          };
         };
-      };
 
-      services.xserver.videoDrivers = [ "nvidia" ];
-      services.ratbagd.enable = true;
-    };
+        services.xserver.videoDrivers = [ "nvidia" ];
+        services.ratbagd.enable = true;
+      };
   };
 }
