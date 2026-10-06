@@ -3,7 +3,6 @@
   "prettier": {
     "allowed": true
   },
-  "ui_font_family": ".SystemUIFont",
   "ui_font_weight": 300.0,
   "buffer_line_height": "comfortable",
   "buffer_font_weight": 300.0,
@@ -104,11 +103,12 @@
     "default_profile": "write",
     "default_model": {
       "provider": "opencode",
-      "model": "go/deepseek-v4-flash",
+      "model": "go/deepseek-flash",
       "enable_thinking": true,
       "effort": "max"
     },
-    "model_parameters": []
+    "model_parameters": [],
+    "commit_message_instructions": "Use the Conventional Commits format: <type>(<scope>): <description>."
   },
   "icon_theme": "Colored Zed Icons Theme Dark",
   "vim_mode": true,
