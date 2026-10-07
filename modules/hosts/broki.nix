@@ -8,7 +8,6 @@
     includes = [
       den.batteries.hostname
       den.aspects.broki.hardware
-      den.aspects.apps.gaming
       den.aspects.utils.thinkfan
       den.aspects.utils.throttled
       (den.batteries.unfree [
