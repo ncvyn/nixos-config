@@ -1,4 +1,10 @@
 {
+  "language_models": {
+    "opencode": {
+      "show_zen_models": false,
+      "show_go_models": true
+    }
+  },
   "format_on_save": "on",
   "prettier": {
     "allowed": true
@@ -95,20 +101,32 @@
     "favorite_models": [
       {
         "provider": "opencode",
-        "model": "go/deepseek-v4-flash",
+        "model": "go/deepseek-v4.1-flash",
         "enable_thinking": true,
-        "effort": "max"
+        "effort": "high"
+      },
+      {
+        "provider": "opencode",
+        "model": "go/claude-haiku-5-5",
+        "enable_thinking": true,
+        "effort": "high"
+      },
+      {
+        "provider": "opencode",
+        "model": "go/gpt-6-luna",
+        "enable_thinking": true,
+        "effort": "high"
       }
     ],
     "default_profile": "write",
     "default_model": {
       "provider": "opencode",
-      "model": "go/deepseek-flash",
+      "model": "go/deepseek-v4.1-flash",
       "enable_thinking": true,
-      "effort": "max"
+      "effort": "high"
     },
     "model_parameters": [],
-    "commit_message_instructions": "Use the Conventional Commits format: <type>(<scope>): <description>."
+    "commit_message_instructions": "Use the Conventional Commits format: <type>(<OPTIONAL scope>): <description>. Type is already clear = do not put scope and parentheses."
   },
   "icon_theme": "Colored Zed Icons Theme Dark",
   "vim_mode": true,
