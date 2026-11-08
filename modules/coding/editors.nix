@@ -1,10 +1,11 @@
 {
-  den.aspects.apps.editors = {
+  den.aspects.coding.editors = {
     nixos =
       { pkgs, ... }:
       {
         environment.systemPackages = with pkgs; [
           zed-editor-fhs
+          bubblewrap
         ];
       };
 

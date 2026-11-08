@@ -8,11 +8,10 @@
 
       den.aspects.apps.browser
       den.aspects.apps.creativity
-      den.aspects.apps.editors
       den.aspects.apps.gaming
       den.aspects.apps.terminal
 
-      den.aspects.coding.agents
+      den.aspects.coding.editors
       den.aspects.coding.lsp
 
       den.aspects.desktop.niri
